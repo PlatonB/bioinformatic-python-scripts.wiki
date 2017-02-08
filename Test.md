@@ -1,0 +1,3 @@
+Welcome to the bioinformatic-python-scripts wiki!
+
+<iframe frameborder="0" allowtransparency="true" scrolling="no" src="https://money.yandex.ru/embed/donate.xml?account=41001832285976&quickpay=donate&payment-type-choice=on&mobile-payment-type-choice=on&default-sum=100&targets=%D0%9F%D0%BE%D0%B4%D0%BD%D1%8F%D1%82%D1%8C+%D1%83%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C+%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8+%D0%B0%D1%81%D0%BF%D0%B8%D1%80%D0%B0%D0%BD%D1%82%D0%B0%3A)&target-visibility=on&project-name=&project-site=https%3A%2F%2Fgithub.com%2FPlatonB%2Fbioinformatic-python-scripts&button-text=05&successURL=" width="508" height="91"></iframe>
